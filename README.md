@@ -32,7 +32,7 @@ L'utilisation d'un modèle **GARCH(1,1)** a confirmé la stabilité du marché.
 ### Prévision de la Volatilité (Août - Novembre 2016)
 L'analyse GARCH(1,1) a permis de projeter la stabilité du risque sur un horizon de 4 mois. Le graphique ci-dessous illustre la constance de la volatilité estimée (Sigma), confirmant la robustesse du modèle.
 
-![Prévision de la Volatilité](hjf.pjg)
+![Prévision de la Volatilité](hgf.jpg)
 
 
 
